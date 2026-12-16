@@ -1,3 +1,6 @@
+https://nqcqhdxa7lbb5qummpklda.streamlit.app/
+
+
 # 한국 크림 리뷰 기반 국가별 반응 예측 챗봇
 
 한국어 크림 리뷰를 입력하면 **미국·일본·러시아에서의 예상 만족 반응**을 비교하고, 분석 보고서(PDF)의 내용을 검색해 질문에 답하는 Streamlit 챗봇이다.
